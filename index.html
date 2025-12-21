@@ -34,11 +34,9 @@
         .sticker-card-mega-vertical {
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            /* 最大幅をさらに広げて迫力を出す */
             width: 100%;
             max-width: 700px; 
             margin: 0 auto;
-            /* タップ・クリックを無効化 */
             pointer-events: none;
             user-select: none;
         }
@@ -55,6 +53,13 @@
         .bubble-right-image {
             position: relative;
             border-radius: 1rem;
+        }
+        /* 口コミ用スタイル */
+        .review-card {
+            transition: transform 0.3s ease;
+        }
+        .review-card:hover {
+            transform: translateY(-5px);
         }
     </style>
 </head>
@@ -124,7 +129,6 @@
             </h2>
             
             <div class="sticker-focus-container px-2">
-                <!-- さらに大きく表示されるようにカードのパディングと画像サイズを調整 -->
                 <div class="sticker-card-mega-vertical rounded-[3.5rem] p-6 shadow-2xl">
                     <div class="bg-white rounded-[3rem] flex items-center justify-center overflow-hidden border border-gray-100">
                         <img src="https://i.postimg.cc/Xqh05Rgn/IMG-0306.jpg" 
@@ -187,6 +191,39 @@
                                  class="bubble-right-image shadow-md hover:scale-105 transition-transform cursor-pointer">
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section (Moved to Bottom) -->
+        <section class="mb-24 px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-blue-900">
+                ユーザーの声
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="review-card bg-white p-8 rounded-3xl shadow-md border-t-4 border-blue-400">
+                    <div class="flex text-yellow-400 mb-4">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic">
+                        「母にスタ連したら『もうええて』と言われました。日常会話にシュールさがプラスされ気に入っています。」
+                    </p>
+                </div>
+                <div class="review-card bg-white p-8 rounded-3xl shadow-md border-t-4 border-blue-400">
+                    <div class="flex text-yellow-400 mb-4">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic">
+                        「でぶすぎます」
+                    </p>
+                </div>
+                <div class="review-card bg-white p-8 rounded-3xl shadow-md border-t-4 border-blue-400">
+                    <div class="flex text-yellow-400 mb-4">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic">
+                        「一緒に暮らすと3日で2キロ増えます」
+                    </p>
                 </div>
             </div>
         </section>
